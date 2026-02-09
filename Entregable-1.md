@@ -1,6 +1,6 @@
 
 
-# Guía de estilo de codificación del proyecto
+# 1. Guía de estilo de codificación del proyecto
 
 ### Introducción
 
@@ -67,5 +67,7 @@ Esta guía de estilo define las normas y buenas prácticas de codificación que 
 
 Todos los integrantes del equipo deberán cumplir esta guía de estilo durante el desarrollo del proyecto, con el fin de mantener la calidad, coherencia y sostenibilidad del código.
 
+# 2. Reglas de programación.
+##
 
 
