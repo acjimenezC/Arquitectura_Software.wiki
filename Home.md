@@ -1,4 +1,3 @@
-Welcome to the Arquitectura_Software wiki!
 
 Descripción de la aplicación
 
