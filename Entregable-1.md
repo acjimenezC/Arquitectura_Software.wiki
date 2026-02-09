@@ -68,6 +68,90 @@ Esta guía de estilo define las normas y buenas prácticas de codificación que 
 Todos los integrantes del equipo deberán cumplir esta guía de estilo durante el desarrollo del proyecto, con el fin de mantener la calidad, coherencia y sostenibilidad del código.
 
 # 2. Reglas de programación.
-##
+
+## Reglas generales
+
+* Todas las funcionalidades del sistema deben respetar la arquitectura definida del proyecto.
+* No se deben mezclar responsabilidades entre módulos.
+* Todo el código debe cumplir la guía de estilo de codificación establecida.
+* El desarrollo debe priorizar la claridad, mantenibilidad y reutilización del código.
+
+---
+
+## Reglas para modelos (Models)
+
+* Todos los modelos deben representar entidades del dominio del sistema.
+* Cada modelo debe heredar de `models.Model`.
+* Los nombres de los modelos deben utilizar PascalCase.
+* Las relaciones entre modelos deben definirse explícitamente mediante claves foráneas o relaciones ManyToMany.
+* No se debe incluir lógica de presentación ni lógica de control en los modelos.
+* Toda modificación en los modelos debe reflejarse mediante migraciones.
+
+---
+
+## Reglas para vistas (Views)
+
+* Toda vista debe estar asociada a una ruta definida en su correspondiente archivo `urls.py`.
+* Las vistas deben ser simples y actuar como intermediarias entre los modelos y los templates.
+* El acceso a las vistas debe controlarse mediante autenticación y validación de roles.
+* Todas las vistas que rendericen contenido HTML deben extender del archivo `base.html`.
+* Las vistas del usuario final, organizador y administrador deben mantenerse separadas.
+
+---
+
+## Reglas para controladores y lógica de negocio
+
+* La lógica de negocio compleja debe abstraerse en servicios, helpers o métodos auxiliares.
+* No se debe duplicar lógica entre distintas vistas.
+* La lógica del sistema no debe depender de la capa de presentación.
+* Las operaciones críticas deben manejar errores y excepciones de forma controlada.
+
+---
+
+## Reglas para rutas (URLs)
+
+* Toda ruta definida debe estar asociada a una vista.
+* Las rutas deben ser claras, descriptivas y coherentes con la funcionalidad que representan.
+* Las rutas deben separarse según el tipo de usuario (usuario final, organizador, administrador).
+* No se deben definir rutas sin un propósito funcional claro.
+
+---
+
+## Reglas para templates
+
+* Todos los templates deben estar escritos en HTML.
+* Todos los templates deben extender de un template base (`base.html`).
+* Los templates deben organizarse por aplicación y tipo de usuario.
+* No se debe incluir lógica de negocio compleja en los templates.
+* Se debe utilizar correctamente el sistema de plantillas de Django.
+
+---
+
+## Reglas para autenticación y autorización
+
+* Toda funcionalidad sensible debe requerir autenticación.
+* El acceso a las funcionalidades debe restringirse según el rol del usuario.
+* No se deben permitir accesos directos a secciones restringidas del sistema.
+* La gestión de sesiones debe realizarse mediante el sistema de autenticación de Django.
+
+---
+
+## Reglas para archivos estáticos
+
+* Los archivos CSS, JavaScript e imágenes deben ubicarse en la carpeta `static`.
+* Los estilos y scripts deben mantenerse separados del contenido HTML.
+* No se deben incluir estilos o scripts inline en los templates.
+
+---
+
+## Reglas para base de datos
+
+* Las consultas a la base de datos deben optimizarse para evitar accesos innecesarios.
+* Se debe evitar el acceso directo a la base de datos desde los templates.
+* Todas las operaciones sobre la base de datos deben manejar errores de forma controlada.
+
+
+
+
 
 
