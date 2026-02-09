@@ -10,8 +10,11 @@ La aplicación es un sistema web para la gestión de eventos, reservas y emisió
 Utilice las siguientes secciones para explorar el proyecto desde una descripción general hasta los detalles técnicos:
 </p>
 
+
+
 <ul>
   <li><a href="https://github.com/acjimenezC/Arquitectura_Software/wiki/Entregable-1"><strong>Entregable_1</strong></a></li>
+  <li><a href="https://github.com/acjimenezC/Arquitectura_Software/wiki/Funcionalidades."><strong>Funcionalidades</strong></a></li>
 </ul>
 
 <hr />
