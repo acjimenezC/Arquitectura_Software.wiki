@@ -11,7 +11,7 @@ Utilice las siguientes secciones para explorar el proyecto desde una descripció
 </p>
 
 <ul>
-  <li><a href="https://github.com/Athina7-7/PriceVision/wiki/Sprint-0"><strong>Sprint 0</strong></a></li>
+  <li><a href="https://github.com/acjimenezC/Arquitectura_Software/wiki/Entregable-1"><strong>Sprint 0</strong></a></li>
 </ul>
 
 <hr />
