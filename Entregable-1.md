@@ -150,6 +150,23 @@ Todos los integrantes del equipo deberán cumplir esta guía de estilo durante e
 * Se debe evitar el acceso directo a la base de datos desde los templates.
 * Todas las operaciones sobre la base de datos deben manejar errores de forma controlada.
 
+---
+
+## Reglas para control de versiones
+
+* Todo push debe compilar y ejecutar correctamente.
+* Los commits deben ser claros y descriptivos.
+* No se permite hacer push directo a main.
+* Todo cambio debe pasar por revisión.
+
+---
+
+## Reglas para testing (tests/)
+
+Todo módulo importante debe tener pruebas.
+* Los tests deben ser automáticos y reproducibles.
+* No se permite código de producción en archivos de test.
+* Los tests deben tener nombres descriptivos.
 
 
 
