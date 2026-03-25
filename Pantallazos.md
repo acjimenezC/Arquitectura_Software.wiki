@@ -8,7 +8,4 @@
 
 ## Reportes de eventos
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/36cc15bb-9e53-4534-9523-0bd811879cb2" />
-
-
-
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/6fed85ba-dbe1-429b-9bde-bc622bfebe9c" />
