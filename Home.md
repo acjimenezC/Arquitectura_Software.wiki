@@ -15,7 +15,7 @@ Utilice las siguientes secciones para explorar el proyecto desde una descripció
 <ul>
   <li><a href="https://github.com/acjimenezC/Arquitectura_Software/wiki/Entregable-1"><strong>Entregable_1</strong></a></li>
   <li><a href="https://github.com/acjimenezC/Arquitectura_Software/wiki/Funcionalidades."><strong>Funcionalidades</strong></a></li>
-  <li><a href="https://github.com/acjimenezC/Arquitectura_Software/wiki/Pantallazos."><strong>Funcionalidades</strong></a></li>
+  <li><a href="https://github.com/acjimenezC/Arquitectura_Software/wiki/Pantallazos"><strong>Pantallazos</strong></a></li>
 </ul>
 
 <hr />
