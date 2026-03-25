@@ -1,6 +1,6 @@
 ## Slide de evento
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/ef74af86-3f4a-41b5-b37d-388c91ab5a7d" />
+<img width="1000" height="460" alt="image" src="https://github.com/user-attachments/assets/ef74af86-3f4a-41b5-b37d-388c91ab5a7d" />
 
 ## Listado de eventos
 
@@ -8,4 +8,4 @@
 
 ## Reportes de eventos
 
-<img width="1000" height="475" alt="image" src="https://github.com/user-attachments/assets/6fed85ba-dbe1-429b-9bde-bc622bfebe9c" />
+<img width="1000" height="460" alt="image" src="https://github.com/user-attachments/assets/6fed85ba-dbe1-429b-9bde-bc622bfebe9c" />
