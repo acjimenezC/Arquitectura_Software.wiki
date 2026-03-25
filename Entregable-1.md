@@ -1,4 +1,46 @@
 
+# TickerFisher
+
+<img width="275" height="260" alt="image" src="https://github.com/user-attachments/assets/2d2a386e-32d7-4397-9923-22755e0b2119" />
+
+## Modelo verbal definitivo 
+### Descripción del proyecto
+
+El proyecto consiste en el diseño y desarrollo de un sistema de tickets y reservas de eventos, cuyo objetivo es gestionar de manera eficiente la creación de eventos, la reserva de cupos, la emisión de entradas y el control de accesos. La solución permitirá centralizar la información del evento, automatizar los procesos de reserva y venta de tickets, y garantizar la disponibilidad en tiempo real, reduciendo errores operativos y mejorando la trazabilidad de las transacciones.
+
+### Alcance del proyecto
+El alcance del proyecto incluye la implementación de los siguientes módulos funcionales:
+Gestión de eventos (creación, edición y configuración de fechas, cupos y precios).
+
+
+ - Gestión de reservas y venta de tickets.
+ - Control de disponibilidad en tiempo real.
+ - Administración de usuarios y roles.
+ - Validación de tickets y control de acceso a eventos.
+ - Generación de reportes básicos para organizadores.
+
+
+El proyecto no contempla la integración con plataformas externas de pago ni sistemas contables en esta fase inicial.
+Actores involucrados
+
+Los actores principales del sistema son:
+ - Administrador del sistema: encargado de la configuración general, gestión de usuarios y supervisión del sistema.
+ - Organizador del evento: responsable de crear eventos, definir cupos, precios y monitorear las reservas.
+ - Usuario final / Asistente: realiza la reserva o compra de tickets y accede al evento.
+
+### Beneficios de la propuesta
+
+La implementación del sistema permitirá mejorar la eficiencia operativa, reducir errores asociados a la gestión manual de reservas, evitar la sobreventa de cupos y proporcionar información confiable en tiempo real. Además, mejorará la experiencia del usuario final mediante un proceso de reserva ágil y seguro, y brindará a los organizadores mayor control, visibilidad y capacidad de toma de decisiones sobre sus eventos. 
+
+
+## Diagrama de clases
+
+<img width="470" height="650" alt="graph1" src="https://github.com/user-attachments/assets/f0bbae48-1dac-474f-b48b-817f4106dec7" />
+
+## Diagrama de arquitectura
+
+<img width="535" height="415" alt="image" src="https://github.com/user-attachments/assets/1571b546-95f7-49a7-8f8a-d8db5fc6330b" />
+
 
 # 1. Guía de estilo de codificación del proyecto
 
